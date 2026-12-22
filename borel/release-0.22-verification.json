@@ -11521,7 +11521,7 @@
       "fixed_points": 10,
       "theory": "K",
       "exact_restriction_roundtrip": true,
-      "seconds": 0.0323
+      "seconds": 0.0575
     },
     "type_C": {
       "group": "Sp18",
@@ -11549,7 +11549,7 @@
       ],
       "index_exponent": 153,
       "symbolic_matrix_avoided": true,
-      "seconds": 0.0041
+      "seconds": 0.007
     },
     "symbolic_rank_three_unimodular_reduction": true,
     "symbolic_doubling_unimodular_certificates": [
@@ -11599,7 +11599,7 @@
       "SYMPLECTIC_K_ORDINARY_SMITH.md": "f43c2ddf91ad6f727480904cf25ee1fed0faeaac6ad0a1992b1b07b21975e064",
       "tools/verify_symplectic_ordinary.py": "5d45b650d2c8cc66695ea14b56304abdb9c9f892a4262fb6b305a30c62d410bf",
       "symplectic-ordinary-verification.json": "ed39417606bd1ff121dc29583c6471e916f3a5bc7d2d0f8e79be90ca8271ea1e",
-      "character-verification.json": "e28a6dbfbcfd3ed980a070a4de6793eba6d90320c32c9437a53bab048c614909"
+      "character-verification.json": "e16a58821c89d44fe8fbef54c6a4be68c25bfad09c83f7b2a7d29737d70c89eb"
     }
   },
   "characteristic_zero_proof": "EXCEPTIONAL_DEGREES.md; toric localized top Chern and explicit boundary Segre classes",
@@ -11710,10 +11710,10 @@
   "finite_check_scope": "Specialized lengths corroborate the separate geometric proof; no inference of characteristic-zero generic degree from specialization.",
   "standard_monomial_counts_rechecked": "Singular vdim and independent integer exponent-slice recursion",
   "regression_tests": 208,
-  "documentation_examples": 54,
-  "local_links_and_anchors": 3009,
+  "documentation_examples": 55,
+  "local_links_and_anchors": 2999,
   "isolated_wheel_tests": 75,
-  "wheel_sha256": "943ca8b76c628251b8ce6073c76c9b156ae71194fd8c81162fd259df2e1a4ba8",
+  "wheel_sha256": "ecf22ff1a546b8fe7290150246bb3e9e5ead000719fff98fc4be288259037394",
   "wheel_sources_and_data_match": true,
   "e6_root_weight_completion": {
     "proper_parabolics": 63,
@@ -11869,7 +11869,7 @@
   },
   "hash_semantics": "SHA256 after CRLF to LF normalization for text; raw bytes for .gz archives and .pdf documents",
   "audit_sha256": {
-    "../README.md": "a85f4a21412f1e5b33979305abe905b013ca3ee675a90f671a8be45ceb6ccf6c",
+    "../README.md": "3260e0d233c9a24d0e9fd2f15457266e3482eef827f1bcf6c08f8262985d85d6",
     "../articles/README.md": "09942c77a72e78b584e0f3980833c5d488cbc226b17df96833e4293f9b6fd005",
     "../articles/classical-equivariant-exposition/README.md": "e03ccc90ed083458c6bb78885d74a65b569a97302bd3cfa75eea7e111a0babf2",
     "../articles/classical-equivariant-exposition/examples-verification.json": "3e91a8551aa254c5829744b2539b3bbc7244427955f2445250809f88e4da14e2",
@@ -11878,7 +11878,7 @@
     "../articles/classical-equivariant-exposition/verification.json": "c5c184cad01c079a481788722bf7ccc06e871e8e16c2414f0ccee841c048bfc2",
     "../articles/classical-equivariant-exposition/verify_examples.py": "c33530c9748fa5780e9a4fba12af1d10701b0c459444cb0264f5faeb9b35f2aa",
     "../articles/classical-equivariant-exposition/verify_pdf.py": "90954a668f52aed07cf0700f65ed3ebfca530760220e7d761b6b8a10c292c354",
-    "../articles/research-program-proposal/README.md": "f2c779e843b8d69602a2d235c1c61374484beb8f3fb185949beb957130e00865",
+    "../articles/research-program-proposal/README.md": "640c32a91e5cf90044734d4366a9ea49486f60c88e6fbfe76aa2e462fe769ab6",
     "../articles/research-program-proposal/main.tex": "d98e14f22e5c85cc8e52bcf99c82f0f07a42be8ccdecf0d93624e773585686c4",
     "../articles/springer-cayley-exposition/README.md": "776373e89fa905ba294fe26acacf943b4c9abfd10206e200efedaeb445115754",
     "../articles/springer-cayley-exposition/main.tex": "41420bfec2288cce033f8175e88f3ad807ffb30d61f8abd80ddcef4f81c6d372",
@@ -11930,7 +11930,7 @@
     "E7_QUADRATIC_DERIVATION.md": "dc6ffba143ce3775b7b635ac124c4149adb2312899aa4ca96a499739e77ce7a5",
     "E7_REFINEMENT_MULTIPLICITIES.md": "282a9bf5d1460245835a0ba035a62d58ee4234402c6048fe06746f17c8b0a803",
     "E7_RELATIVE_IMAGE_API.md": "1a553c8d83196c97ff543b2ceba76bd3b1f4b960ff109c235c91ee0e4a01c460",
-    "E7_REMAINING_PARABOLICS.md": "a83752c11df05a1913d97bbce9c3dd8a383e4f3659fd90cd923b47defc537306",
+    "E7_REMAINING_PARABOLICS.md": "c239e17ab9e4421e681d2fb7f94ced28542323cafa52ad040d20d164fe62a374",
     "E7_REPRESENTATION_COMPARISON.md": "caf9fced1571fc0d181eca9cd87212bec17388b7f4efda57ef1f7812e43fba45",
     "E7_ROOT_WEIGHT_AUDIT.md": "9dab2cc0648c9fec1bd979b8a91b558eb52f102b663db21dff77115967200783",
     "E7_ROOT_WEIGHT_COMPARISON.md": "a0bebc9fd7ad9d44a70e68f245a1e13ff6e904237c797dd49ca405019e9b2137",
@@ -12062,7 +12062,7 @@
     "cayley-fiber-review-audit.json": "b7ba4857fce482abe75facc8513300f261a31c27732c010fb4d28bbfc98543ad",
     "cayley-literature-verification.json": "3a8b165adfe5736bcc7f9aea80c9afbc221e1248f8d6af64b1fbe5efe5dfe01c",
     "central-rigidity-audit.json": "704eeba2e97ec0b34cf45821f5092bf09216249d26e0b30b552e9c88f84488b1",
-    "character-verification.json": "e28a6dbfbcfd3ed980a070a4de6793eba6d90320c32c9437a53bab048c614909",
+    "character-verification.json": "e16a58821c89d44fe8fbef54c6a4be68c25bfad09c83f7b2a7d29737d70c89eb",
     "classical-adapted-basis-release.json": "7aab96dc6555d4279aa5c27efbe0e9f7170e0597b013d37934764a908c372a68",
     "classical-adjoint-fibers-verification.json": "4dee891ff8c293496fea04b7f3a1ea863998b945e7ff0a6c2b7d3a7c18e56790",
     "classical-divided-generator-test.json": "0d403d18c99343c0e043fbb281c402b33d480dcc5bd43c1728fdbb5bc67a74f0",
@@ -12075,7 +12075,7 @@
     "cubic-levi-refinements-audit.json": "9fa4e113b1e7db3c4b39fa9e21e40ae20dc382d1d6e4c4f6c66981ee2ac473c5",
     "cubic-levi-refinements-verification.json": "bc481931f26c5548335cde52c1c0767974ff51c9c61978cce3f18b8ac6995efa",
     "cubic-root-coefficients-audit.json": "f8ba367fdc7ce84ee08787e04e6c1b807dd7ba19c537d996c60793d30d78bbc6",
-    "documentation-verification.json": "c40415f839558eea416fd2a54e80d7a9925180e867c89b20b85e45e71f6a8650",
+    "documentation-verification.json": "a1bceeb221862eb36e526ba3faf376f69c9ea00eef75d15cfe1905007862ee69",
     "e6-adjoint-deformation-verification.json": "bffa1a623b82690b298598b33c6069628011031c03cfd57d572473a9d54ede13",
     "e7-companion-geometry-audit.json": "f5e6f9e53340e7d94ae00f67b02cc58789dff83f27a226485541b2b079fbd240",
     "e7-companion-membership-verification.json": "ffd4a22193b9ac181a98fa7225b2589fb48cf33e422ef21686b99262ad37d412",
@@ -12108,7 +12108,7 @@
     "e8-last-case-exploration.json": "321da42d115e912f9c85522b620013bfd679de7e4a1d63d821ef636bdf036335",
     "e8-weyl-transfers-audit.json": "43049898dfeb7bde61d3d106488b9fc35a5069551c265b44449c107e040f8895",
     "e8-weyl-transfers-verification.json": "0aaf1364d880258de51595c9ea3a50e367f5caea621b6633a912e769538ac3bd",
-    "equivariant-verification.json": "e59311bf23eca574759b304c0b82605bb36c80ea871e8410a0764435418dc98e",
+    "equivariant-verification.json": "0b5021ac3fc6023e9d84bbb649950a087d2517ea77b16d3e95e022af4aa1c7e8",
     "exceptional-adjoint-contact-audit.json": "f68adee11ce4ff4530108fd8a8c0df3a2fd980f3627c20db1f97d5949a480abd",
     "exceptional-adjoint-contact-verification.json": "fd0c53c1808738ed28f05db6263c68b3adfc779bcf5d24527fed21fa7d61dcf4",
     "experiments/a5-even-block-sources-audit.json": "545505e1e6644975343977f2e44ee2937d9e9a555987f50ae9b1a4d6658b6bdd",
@@ -12473,7 +12473,7 @@
     "g2-borel-rank-verification.json": "7be16bc3f6bb6a197b9dcb929c3e050f33f070dd5abdf7fe1f213d59aa71b399",
     "general-cayley-degree-verification.json": "7cd0bc3a4432bc52279acf1b63bcbdc0a7ff918655e1cd79572e3a016b5c8b13",
     "general-cayley-fiber-critical-verification.json": "11a90a210b0c04548bd435b50a876508b610837fbf59ccf1bc4d0b298b3e5bb4",
-    "geometry-wheel-verification.json": "75a525a515e939588b202c9f35f47ed6209c7f30bd06d2d8cf7fe0a6a7944a49",
+    "geometry-wheel-verification.json": "bda9a533c0ef4263eef7c486b73da25b8393512b5a844d57aff14d5eabc38fd7",
     "half-spin-boundary-verification.json": "a6abdf16613ae513d613f767b94fb012895dbfb092c48087830ba103f5c5dae2",
     "half-spin-cayley-verification.json": "28dedcd549daad73c8c9a2d5be12398dca962f060b5e27b51cea57f1205cb568",
     "half-spin-degree-verification.json": "47bfc74e980c3c8cc27b07df222585377b8290bd01ba01d16c7b4658503d8907",

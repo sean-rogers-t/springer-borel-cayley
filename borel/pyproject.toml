@@ -16,7 +16,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/sean-rogers-t/Sage-programs"
+Repository = "https://github.com/sean-rogers-t/springer-borel-cayley"
 
 [tool.setuptools.packages.find]
 where = ["src"]

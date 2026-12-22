@@ -5,7 +5,7 @@
   "documents": [
     {
       "file": "../README.md",
-      "python_blocks_executed": 0
+      "python_blocks_executed": 1
     },
     {
       "file": "../articles/README.md",
@@ -812,7 +812,7 @@
       "python_blocks_executed": 0
     }
   ],
-  "local_links_and_anchors_checked": 3009,
-  "python_blocks_executed": 54,
+  "local_links_and_anchors_checked": 2999,
+  "python_blocks_executed": 55,
   "scope": "Python fences executed in reading order in a fresh namespace per document; local links and anchors checked. Shell snippets and external URLs were not automatically executed or crawled."
 }

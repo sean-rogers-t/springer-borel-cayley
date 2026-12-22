@@ -105,7 +105,7 @@ to be justified separately.
 
 ## Next milestones after the E7 completion
 
-Updated 21 October 2026. [PR 10](https://github.com/sean-rogers-t/Sage-programs/pull/10)
+Updated 21 October 2026. [PR 10](https://github.com/sean-rogers-t/springer-borel-cayley/pull/10)
 is merged into master as `df20de9`. The
 [complete relative E7 theorem](../../borel/E7_ALL_PARABOLICS.md) covers all
 127 proper standard parabolics; the E6 comparison already covers all 63.

@@ -7,7 +7,7 @@
   "errors": 0,
   "skipped": 0,
   "command": "PYTHONPATH=src sage -python tools/verify_character_release.py",
-  "seconds": 151.792,
+  "seconds": 227.744,
   "source_hash_semantics": "SHA256 with CRLF normalized to LF.",
   "source_sha256": {
     "src/sage_borel/__init__.py": "dd678287ede5d2bbfd72619401054b523f5624fba701c121849e03ab99d49935",
@@ -75,7 +75,7 @@
     "src/sage_borel/data/exceptional_generators.json": "702bff624a8700d39567204c09f5365308e3f5b71817b476d0e8da38062b0a51",
     "tests/data/exceptional_expected.json": "d3d25de5b3a66f98c7266ba22da7966d0ddb35e252befcdb2360bc0dd143f749",
     "tests/data/e7_relative_audited_bases.json": "dcd7e7d630999f8ebc82e39026ffd289fb66995a79f115e6afec74a6407bd8e3",
-    "pyproject.toml": "a16d574c3d63a6a1365bbb1bd43e65516247a655a5d27fa311d15e29741c74e3",
+    "pyproject.toml": "0aeb944f4513ca0a719afb30db2ed72d6f3c2a68b226ddcdc0e74bd946bb8f6d",
     "tests/data/e6_relative_audited_base.json": "ff8850aade5f9476dc39323e8cb33eeae1c25a86e70a573d91ca48a03404eecd",
     "tools/verify_character_release.py": "ac2aee492ce53878f62b2f4010d130c42f077431640c70afa3e999ddbc220e3a"
   }

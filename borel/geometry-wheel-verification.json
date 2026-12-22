@@ -5,5 +5,5 @@
   "command": "sage -python tools/verify_geometry_wheel.py",
   "isolated_import_verified": true,
   "wheel": "sage_borel-0.22.0-py3-none-any.whl",
-  "wheel_sha256": "943ca8b76c628251b8ce6073c76c9b156ae71194fd8c81162fd259df2e1a4ba8"
+  "wheel_sha256": "ecf22ff1a546b8fe7290150246bb3e9e5ead000719fff98fc4be288259037394"
 }

@@ -3,7 +3,7 @@
 This note continues the [112-case result](E7_D4_REFINEMENT.md). It separates
 classical inputs, exact repository deductions and unresolved cases. No
 literature-priority claim is made. The preceding D4 work was merged into
-master through [PR 9](https://github.com/sean-rogers-t/Sage-programs/pull/9),
+master through [PR 9](https://github.com/sean-rogers-t/springer-borel-cayley/pull/9),
 merge commit `2cee8aa`.
 
 **Completion update.** The [complete E7 theorem](E7_ALL_PARABOLICS.md)

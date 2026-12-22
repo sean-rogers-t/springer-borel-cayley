@@ -1,115 +1,159 @@
-# Sage-programs
-This is a repository of functions I used to explicitly compute the Borel Morphism.
+# Springer–Borel images and generalized Cayley maps
 
-The [research ledger](borel/RESEARCH_LEDGER.md) tracks uniform results, exact
-cases, partial arguments, counterexamples and open questions. The priority
-is generalizable mathematics, with case calculations supporting that goal.
-The [next milestones](articles/research-program-proposal/README.md#next-milestones-after-the-e7-completion)
-prioritize packaging the complete relative formulas, explaining their
-structure, and then extending the absolute and equivariant image results.
+A nontrivial representation $\rho$ of a complex simple group $G$ determines a map
+$\theta_\rho:G\to\mathfrak g$. Two questions connect the work in this repository.
 
-The new [sage-borel library](borel/README.md) packages the corrected calculations,
-supports arbitrary parabolics and finite Lie types, and avoids full Weyl-group
-enumeration. It includes independent tests and benchmarks through rank 20.
-The original program files are preserved unchanged.
+* **Integral Schubert calculus.** Which integral combinations of Schubert classes on $G/P$ come from characters of a Levi subgroup? How does the answer change with the representation?
+* **Geometry of the inverse map.** How many points map to a general element of the Lie algebra? Which permutations of those points arise as the target moves, and what happens when its centralizer grows?
 
-The all-parabolic [E7](borel/E7_RELATIVE_IMAGE_API.md) and
-[E6](borel/E6_RELATIVE_IMAGE_API.md) summary APIs now package
-the complete relative Smith data and minimal/adjoint representation
-comparisons, with source normalization and proof provenance. It avoids
-Schubert matrices for summary queries; absolute cohomology/image cokernels
-remain a separate calculation.
+Even projective space detects the difference between rational and integral images.
+Take the defining representation of $\mathrm{SL}_n$, let $P_1$ stabilize a line,
+and write $h$ for the hyperplane class on $\mathbb P^{n-1}$. In degree $2d$ the
+[image from integral characters](borel/LOCAL_IMAGE_BOUND.md) is exactly
 
-The [G2 full-flag calculation](borel/G2_FULL_FLAG.md) completes the
-minimal-representation images on every proper standard G2 parabolic.
-It proves the integral image presentation and records all absolute Smith
-factors, with an independent native root/coroot Chevalley audit. Adjoint
-and other irreducible images follow by the proved source-scaling law.
+$$
+J_{\rho,L}^{d}=\frac{n}{\gcd(n,d)}\,\mathbb Z h^d,\qquad 0\le d<n.
+$$
 
-The [exceptional catalogue](borel/EXCEPTIONAL.md) supplies named generator
-calculations for G2, F4, E6 and E7, plus the displayed E8 dissertation cases.
+For $\mathbb P^5$ the first three positive degrees give $6h$, $3h^2$ and $2h^3$
+as lattice generators. Where does $3h^2$ come from? Squaring $6h$ gives $36h^2$,
+and the second elementary symmetric polynomial in the five roots $x_1-x_j$
+gives $\binom{6}{2}h^2=15h^2$. Their integral combination
+$5(15h^2)-2(36h^2)=3h^2$ recovers the generator.
 
-The [E6/P1 and E7/P7 character APIs](borel/MINUSCULE_CHARACTER_API.md)
-compute the certified integral sources and their complete Borel images.
-The [E6 representation comparison](borel/E6_REPRESENTATION_COMPARISON.md)
-proves the minimal and adjoint source formulas, their all-Levi image sums
-and intersections, and records the independently checked E6/P1 tables.
-The [sharp E6 root-to-weight comparison](borel/E6_ROOT_WEIGHT_COMPARISON.md)
-and its [three-case completion](borel/E6_REMAINING_CASES.md) now determine
-the relative 3-primary image factors on all 63 proper standard parabolics,
-with [complete new tables](borel/E6_REMAINING_TABLES.md) and a separate
-[proof/source audit](borel/E6_REMAINING_AUDIT.md).
-The [E7 minimal/adjoint comparison](borel/E7_REPRESENTATION_COMPARISON.md)
-now provides the corresponding full-source proof, complete E7/P7
-comparison and independent audit.
-The [E7/P7 root-to-weight basis theorem](borel/E7_ROOT_WEIGHT_COMPARISON.md)
-explains all its relative 2-primary factors and proves exponent 2 for
-all 64 refinements of P7, with a separate [audit](borel/E7_ROOT_WEIGHT_AUDIT.md).
-The [E7 refinement extension](borel/E7_REFINEMENT_MULTIPLICITIES.md) proves
-multiplicities through degree nine on all 64 refinements, with independent
-checks and an explicit obstruction to a six-generator source shortcut.
-The [A6 intermediary proof](borel/E7_FULL_FLAG_COMPARISON.md) now gives
-all-degree full-flag multiplicities and relative factors on 109 proper
-E7 parabolics, including 61 of those 64 refinements. The
-[D5 completion](borel/E7_D5_REFINEMENT.md) adds both D5 cases, making
-111 proper parabolics and 63/64 refinements. The
-[D4 completion](borel/E7_D4_REFINEMENT.md) now proves the common formula
-q P_W/((1+q)P_WI) for all 64 refinements in all degrees, and makes
-112 proper parabolics in total. The [complete E7 theorem](borel/E7_ALL_PARABOLICS.md)
-now determines the relative full root/weight image factors on **all 127
-proper standard parabolics**. Every nonunit relative factor is two.
-The completion includes [E7/P6](borel/E7_D5_A1_COMPARISON.md), with 366
-factors, [D4+A1](borel/E7_D4_A1_COMPARISON.md), with 3,618, and a common
-[even-block formula](borel/E7_A5_FAMILY.md) for twelve A5-family diagrams.
-All-degree integral source proofs and separate native image audits support
-the formulas. Published inputs, finite E7 deductions and unresolved
-structural generalizations are distinguished.
-The [general trace-source theorem](borel/TRACE_SOURCE_THEOREM.md) now
-proves degree-one generation for every supported normalized representation
-map, with a 59-case independent weight/lattice audit and a public certificate.
-The [irreducible lattice classification](borel/IRREDUCIBLE_CHARACTER_LATTICES.md)
-now gives the full linear source from the highest weight and trace index,
-without enumerating representation weights, for all exceptional groups.
-It includes a general proof, a fast API and separate exact-arithmetic checks.
+## One map, two questions
 
-The [Springer geometry API](borel/SPRINGER_GEOMETRY.md) computes adjoint
-quotient coordinates and full critical determinants. It includes complete
-G2 minimal/adjoint formulas of generic degrees 6 and 18, independent matrix
-checks, and the quadratic coordinates for E6/E7 minimal and adjoint maps.
-The [E6 geometry extension](borel/E6_GEOMETRY.md) now supplies all six
-quotient coordinates and both full 78-dimensional determinant products,
-with exact unisolvent certificates and independent representation matrices.
-The [E7 geometry extension](borel/E7_GEOMETRY.md) supplies all seven
-coordinates through degree 18 and both full 133-dimensional determinant
-products, with exact certificates and independent 56/133-dimensional matrices.
-The [generic-degree calculation](borel/EXCEPTIONAL_DEGREES.md) gives E6
-degrees 1080/2754 and E7 degrees 7272/33664 for the minimal/adjoint Springer
-maps on simply connected groups, with geometric proofs and independent audits.
+Let $G$ be simple and simply connected over $\mathbb C$, with maximal torus
+$T\subset L\subset P$, where $L$ is a Levi subgroup of the parabolic $P$.
+For a representation with injective differential, trace projection defines
 
-The [graded image calculator](borel/IMAGE_RELATIONS.md) computes exact relations
-among chosen generator images, with two-step symplectic flag experiments and
-an invariant-theory derivation of their joint-image presentation.
+$$
+B_\rho(Y,X)=\operatorname{tr}(d\rho(Y)d\rho(X)),\qquad
+B_\rho(\theta_\rho(g),X)=\operatorname{tr}(\rho(g)d\rho(X)).
+$$
 
-The [proof and literature status](borel/PROOF_STATUS.md) separates published
-inputs, deductions checked in this repository, finite evidence and conjectures.
-The audit does not establish originality or replace external mathematical review.
-The [orthogonal Smith-factor notes](borel/ORTHOGONAL_SMITH.md) record audited
-deductions for type B/D restrictions, stable primitivity, quadric formulas and
-an integral gluing rule. The [general type B proof](borel/TYPE_B_GENERAL_SMITH.md)
-and [general type D proof](borel/TYPE_D_EVEN_GLUING_THEOREM.md) now give complete
-normalized Smith multiplicity formulas in every rank. In D, all saturated
-square/Euler gluing comes from the explicitly counted unit overlap.
-The [fast formula API](borel/ORTHOGONAL_API.md) now exposes these B/D
-multiplicities without Schubert matrices, including explicit sector and
-normalization choices.
-The [integrated D audit](borel/TYPE_D_EVEN_GLUING_AUDIT.md) records the proof
-dependencies and independent finite checks. These are unpublished repository
-deductions, without a novelty claim or external certification. The unit
-counting polynomial itself is classical Birkhoff/Hall enumeration.
+This is the generalized Cayley map of [Kostant and Michor](https://arxiv.org/abs/math/0109066).
+On $T$ it takes values in $\mathfrak t=\operatorname{Lie}(T)$.
+[Rogers's torus formula](https://doi.org/10.1080/00927872.2017.1407418)
+expresses the restriction in terms of the weights and their multiplicities.
 
-Research articles and the independently checked F4, E6 and E7 Springer-morphism
-note are indexed in [articles/README.md](articles/README.md).
+Write $\theta_\rho^*$ for pullback along that restriction. For a polynomial $f$
+on $\mathfrak t$ invariant under the Levi Weyl group $W_L$, the Springer–Borel map satisfies
 
-The completed dissertation proof, type A and D extensions, comparison with
-Parts II and III, and exact calculation checks are in
-[the combinatorial proof note](articles/combinatorial-proofs/README.md).
+$$
+\xi_\rho^P(\theta_\rho^* f)=\beta^P(f)\in H^{2*}(G/P;\mathbb C),
+$$
+
+where $\beta^P$ is the Borel characteristic map. This uses the inverse of
+$\theta_\rho^*$ **on its image**. Polynomial degree $d$ gives cohomological degree $2d$.
+The published starting points are [Kumar, Part I](https://doi.org/10.1007/s00208-015-1325-6),
+[Kumar and Rogers, Part II](https://doi.org/10.1016/j.jalgebra.2020.02.029) and
+[Kumar and Xie, Part III](https://doi.org/10.1016/j.jpaa.2023.107539).
+
+The results below are drawn from the project's proof notes and computational audits.
+The [research ledger](borel/RESEARCH_LEDGER.md) records their scope and open questions.
+
+## Integral images
+
+Let $X=X^*(T)$ be the weight lattice and $\mathbb Z[X]$ the ring of integral
+virtual characters of $T$. The [degree-one theorem](borel/TRACE_SOURCE_THEOREM.md)
+determines the full integral torus source
+
+$$
+\mathcal C_\rho
+=\{f\in\operatorname{Sym}_{\mathbb Q}(X\otimes\mathbb Q):\theta_\rho^*f\in\mathbb Z[X]\}
+=\operatorname{Sym}_{\mathbb Z}(\Lambda_\rho),
+$$
+
+where $\Lambda_\rho$ is its [lattice of linear forms](borel/IRREDUCIBLE_CHARACTER_LATTICES.md).
+Taking invariants and applying $\beta^P$ gives $J_{\rho,L}=\beta^P(\mathcal C_\rho^{W_L})$.
+The invariant ring can require higher-degree generators.
+
+Which multiples of Schubert classes must occur? If $t_G$ is the torsion index of $G$ and $e_\rho$
+is the exponent of $X/\Lambda_\rho$, the [general bound](borel/LOCAL_IMAGE_BOUND.md)
+puts $t_G e_\rho^d H^{2d}(G/P;\mathbb Z)$ inside $J_{\rho,L}^d$.
+For sharper comparisons, a Smith factor $s$ means that in suitable integral bases
+one image generator is $s$ times a primitive class in the comparison lattice.
+
+* **Orthogonal Grassmannians.** For $n=a+k$, the normalized generators $q_i=e_i(x_{a+1}^2,\ldots,x_n^2)$ on $\operatorname{OG}(a,2n+1)$ have [explicit multiplicities](borel/TYPE_B_GENERAL_SMITH.md) for every factor $2^e$, $0\le e\le\min(a,k)$, in the saturation of their rational span. The [even orthogonal square image](borel/TYPE_D_SQUARE_THEOREM.md) has the same factors degree by degree, with [explicit bases](borel/CLASSICAL_ADAPTED_SMITH_BASIS.md) in both types. A [separate gluing theorem](borel/TYPE_D_EVEN_GLUING_THEOREM.md) treats the Euler generator.
+* **Symplectic two-step flags.** The [joint image](borel/TYPE_C_JOINT_PRIMITIVITY.md) of the two normalized families is saturated. The quotient by the sum of the two separate images is torsion-free.
+* **Exceptional flags.** The comparison of the root-lattice and weight-lattice invariant images covers all 63 proper standard parabolics of [$E_6$](borel/E6_RELATIVE_IMAGE_API.md) and all 127 of [$E_7$](borel/E7_RELATIVE_IMAGE_API.md). The nonunit relative factors belong to $\{3,9,27\}$ in $E_6$ and equal two in $E_7$. The [$G_2/B$ calculation](borel/G2_FULL_FLAG.md) compares the image directly with integral cohomology.
+* **Equivariant $K$-theory.** In the projective family above, specializing the equivariant image at the identity can lose information. The [kernel of the map to the ordinary image](borel/TYPE_A_K_INTEGRAL_RECURRENCE.md) has exponent exactly $n$ for $n\ge3$ and vanishes for $n=2$.
+
+## Degrees, fibers and monodromy
+
+The generic degree counts inverse points of a **fixed** Springer–Cayley map.
+These are degrees on the simply connected groups.
+
+| Group | Minimal representation | Generic degree | Adjoint degree |
+| --- | ---: | ---: | ---: |
+| [$G_2$](borel/SPRINGER_GEOMETRY.md) | 7-dimensional | 6 | 18 |
+| [$E_6$](borel/EXCEPTIONAL_DEGREES.md) | 27-dimensional | 1,080 | 2,754 |
+| [$E_7$](borel/EXCEPTIONAL_DEGREES.md) | 56-dimensional | 7,272 | 33,664 |
+
+For the adjoint map of $E_6$, the normalized Newton volume is 2,808.
+Subtracting the boundary contribution and accounting for the central cover gives
+$(2808-1890)\cdot3=2754$.
+
+**Special targets.** Fix a proper Levi subgroup $K$. For general
+$h\in\mathfrak z(\mathfrak k)$ with $Z_G(h)=K$, the
+[adjoint fiber theorem](borel/ADJOINT_GENERIC_FIBER_THEOREM.md) gives smoothness of
+$\theta_{\mathrm{Ad}}^{-1}(h)\cap G_{\mathrm{reg}}$ as a scheme, including regular
+nonsemisimple points. It can be empty. Among nonempty fibers, the
+[dimension classification](borel/ADJOINT_GENERIC_EXCESS_CLASSIFICATION.md)
+finds exactly three pairs $(G,K)$ up to conjugacy with dimension above
+$\dim K-\operatorname{rank}G$.
+
+**Monodromy.** Following inverse points around loops permutes them. The
+[exceptional classification](borel/EXCEPTIONAL_ALL_CLASSIFICATION.md) treats every nontrivial
+irreducible representation. In $G_2,F_4,E_8$ the full symmetric group occurs.
+In $E_7$ the points come in pairs, and the action allows arbitrary permutations
+of pairs with an even number of reversals. In $E_6$ the central character determines
+whether one gets the full symmetric group or an action on triples. For type A, see the
+[strictly dominant theorem](borel/A_STRICT_SECOND_GUIDE.md) and the
+[consecutive-support criterion](borel/A_WALL_INTERVAL_GUIDE.md).
+
+**Open in this project.** For $\mathrm{SL}_n$ with $n\ge7$, can one prove full
+symmetric monodromy on the set of deck-group orbits for longer consecutive
+supports without the current sign test? A second problem is to treat disconnected
+supports uniformly.
+
+## Reproduce two calculations
+
+From the repository root, start a Python session with SageMath in a POSIX shell.
+
+```sh
+cd borel
+PYTHONPATH=src sage -python
+```
+
+```python
+from sage_borel import g2_character_algebra, exceptional_springer_degree
+
+# Full character image of the 7-dimensional representation in H^6(G2/B, Z)
+g2 = g2_character_algebra()
+factors = g2.integral_degree(3, include_ambient=True).smith_factors
+assert factors == (24, 144)
+
+# Generic degree of the adjoint map on simply connected E6
+e6 = exceptional_springer_degree("E6", representation="adjoint")
+assert (e6.normalized_volume, e6.boundary_contribution, e6.central_cover) == (2808, 1890, 3)
+assert e6.degree == 2754
+print(factors, e6.degree)
+```
+
+The first result gives the quotient $\mathbb Z/24\oplus\mathbb Z/144$.
+The second reads the degree and its ingredients from the
+[degree calculation and audit](borel/EXCEPTIONAL_DEGREES.md).
+
+## Reading and verification
+
+The [papers and expositions](articles/README.md) give the published background.
+The [proof status guide](borel/PROOF_STATUS.md) distinguishes written arguments
+from finite checks and conjectures. The audits are internal. No claim of
+publication priority is implied.
+
+For code, start with the [SageMath library](borel/README.md),
+[Schubert multiplication and inverse Borel calculations](borel/SCHUBERT_CALCULUS.md)
+or [orthogonal generators](borel/ORTHOGONAL_API.md). The original Sage programs,
+including [open.sage](open.sage), remain at the repository root.

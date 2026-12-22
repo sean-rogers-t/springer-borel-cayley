@@ -9,7 +9,7 @@
     "fixed_points": 10,
     "theory": "K",
     "exact_restriction_roundtrip": true,
-    "seconds": 0.0323
+    "seconds": 0.0575
   },
   "type_C": {
     "group": "Sp18",
@@ -37,7 +37,7 @@
     ],
     "index_exponent": 153,
     "symbolic_matrix_avoided": true,
-    "seconds": 0.0041
+    "seconds": 0.007
   },
   "symbolic_rank_three_unimodular_reduction": true,
   "symbolic_doubling_unimodular_certificates": [
@@ -87,6 +87,6 @@
     "SYMPLECTIC_K_ORDINARY_SMITH.md": "f43c2ddf91ad6f727480904cf25ee1fed0faeaac6ad0a1992b1b07b21975e064",
     "tools/verify_symplectic_ordinary.py": "5d45b650d2c8cc66695ea14b56304abdb9c9f892a4262fb6b305a30c62d410bf",
     "symplectic-ordinary-verification.json": "ed39417606bd1ff121dc29583c6471e916f3a5bc7d2d0f8e79be90ca8271ea1e",
-    "character-verification.json": "e28a6dbfbcfd3ed980a070a4de6793eba6d90320c32c9437a53bab048c614909"
+    "character-verification.json": "e16a58821c89d44fe8fbef54c6a4be68c25bfad09c83f7b2a7d29737d70c89eb"
   }
 }
