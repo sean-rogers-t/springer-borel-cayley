@@ -5,6 +5,10 @@ original article PDFs are preserved byte for byte. The verification note is a
 separate local review prepared on 16 October 2026; its proposed corrections are
 not a published erratum and do not modify the source articles.
 
+The [publications and dissertation](publications/README.md) folder contains Sean
+Rogers’s manuscripts on the Springer morphism and Levi subgroups, along with
+his 2018 doctoral dissertation.
+
 ## Research program proposal
 
 The [comprehensive research statement](research-statement/README.md), dated
