@@ -16,10 +16,19 @@ J_{\rho,L}^{d}=\frac{n}{\gcd(n,d)}\,\mathbb Z h^d,\qquad 0\le d<n.
 $$
 
 For $\mathbb P^5$ the first three positive degrees give $6h$, $3h^2$ and $2h^3$
-as lattice generators. Where does $3h^2$ come from? Squaring $6h$ gives $36h^2$,
-and the second elementary symmetric polynomial in the five roots $x_1-x_j$
-gives $\binom{6}{2}h^2=15h^2$. Their integral combination
+as lattice generators. Why $3h^2$? Write $x_i$ for the diagonal weights and
+$E_j$ for the elementary symmetric polynomials in the five roots $x_1-x_i$
+with $2\le i\le 6$. The Levi Weyl group permutes these roots, so $E_1^2$ and
+$E_2$ span the integral source in polynomial degree two. Their images are
+$36h^2$ and $15h^2$. Both coefficients are divisible by three, and
 $5(15h^2)-2(36h^2)=3h^2$ recovers the generator.
+
+**How we work.** Sean Rogers directs the research. OpenAI Codex agents use
+`$research-team` to divide proof development, independent computation and
+adversarial review. The `$research-loop` skill tracks what each attempt
+establishes and which question to try next. [Follow one calculation from a
+character lattice to a hand check](RESEARCH_METHOD.md) or browse the
+[papers and dissertation](articles/publications/README.md).
 
 ## One map, two questions
 
@@ -118,9 +127,19 @@ symmetric monodromy on the set of deck-group orbits for longer consecutive
 supports without the current sign test? A second problem is to treat disconnected
 supports uniformly.
 
-## Reproduce two calculations
+## Reproduce the integral calculation and inspect a degree formula
 
-From the repository root, start a Python session with SageMath in a POSIX shell.
+With Python alone, you can check the $G_2/B$ calculation from the repository
+root. The [audit](borel/experiments/audit_g2_full_flag.py) reconstructs 72
+columns by Chevalley multiplication and refreshes its
+[report](borel/experiments/g2-full-flag-audit.json), including the runtime.
+
+```sh
+python -B borel/experiments/audit_g2_full_flag.py
+```
+
+To use the library, start a SageMath Python session from the repository root
+in a POSIX shell.
 
 ```sh
 cd borel
@@ -142,9 +161,10 @@ assert e6.degree == 2754
 print(factors, e6.degree)
 ```
 
-The first result gives the quotient $\mathbb Z/24\oplus\mathbb Z/144$.
-The second reads the degree and its ingredients from the
-[degree calculation and audit](borel/EXCEPTIONAL_DEGREES.md).
+The first call computes the image with quotient $\mathbb Z/24\oplus\mathbb Z/144$.
+The second [evaluates the formula](borel/src/sage_borel/degrees.py) using
+the counts established in the [degree calculation and audit](borel/EXCEPTIONAL_DEGREES.md).
+To check the boundary contribution itself, start with that argument.
 
 ## Reading and verification
 
@@ -153,7 +173,9 @@ The [proof status guide](borel/PROOF_STATUS.md) distinguishes written arguments
 from finite checks and conjectures. The audits are internal. No claim of
 publication priority is implied.
 
-For code, start with the [SageMath library](borel/README.md),
-[Schubert multiplication and inverse Borel calculations](borel/SCHUBERT_CALCULUS.md)
-or [orthogonal generators](borel/ORTHOGONAL_API.md). The original Sage programs,
-including [open.sage](open.sage), remain at the repository root.
+For new calculations, use the [SageMath library](borel/README.md), which
+incorporates the corrections from the audit of the historical scripts.
+See [Schubert multiplication and inverse Borel calculations](borel/SCHUBERT_CALCULUS.md)
+or [orthogonal generators](borel/ORTHOGONAL_API.md). The repository root
+preserves the original programs, including [open.sage](open.sage).
+The [migration guide](borel/MIGRATION.md) pairs old functions with current calls.
